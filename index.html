@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog - Homepage (File 1)</title>
+    <!-- Intent: Connects File 1 (HTML) with the external stylesheet (style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Liquid Glass Navigation Bar -->
+    <!-- Intent: Provides quick switching between File 1 (Homepage) and File 2 (Travel Stories) with iOS-style glassmorphism -->
+    <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="travel_stories.html" class="nav-link">Travel Stories</a>
+    </nav>
+
+    <!-- Main Content Container with Glass Backplate -->
+    <div class="glass-container">
+        <h1>Travel Blog</h1>
+
+        <!-- Interactive Number Navigation Blocks (1 - 4) -->
+        <!-- Intent: Circular quick-jump buttons linking directly to target continent sections inside File 1 -->
+        <div class="number-container">
+            <a href="#dest1" class="num-block block-1" title="Jump to Europe">1</a>
+            <a href="#dest2" class="num-block block-2" title="Jump to Asia">2</a>
+            <a href="#dest3" class="num-block block-3" title="Jump to America">3</a>
+            <a href="#dest4" class="num-block block-4" title="Jump to Africa">4</a>
+        </div>
+
+        <hr>
+
+        <!-- Destination 1: Europe -->
+        <!-- Intent: Renders structured nested lists (ordered countries, unordered cities) for Europe -->
+        <section id="dest1" class="destination-section">
+            <h2>Destination 1: Europe</h2>
+            <ol>
+                <li>France
+                    <ul>
+                        <li>Paris</li>
+                        <li>Nice</li>
+                        <li>Marseille</li>
+                    </ul>
+                </li>
+                <li>Italy
+                    <ul>
+                        <li>Rome</li>
+                        <li>Florence</li>
+                        <li>Venice</li>
+                    </ul>
+                </li>
+                <li>Greece
+                    <ul>
+                        <li>Athens</li>
+                        <li>Thessaloniki</li>
+                        <li>Santorini</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Destination 2: Asia -->
+        <!-- Intent: Renders structured nested lists (ordered countries, unordered cities) for Asia -->
+        <section id="dest2" class="destination-section">
+            <h2>Destination 2: Asia</h2>
+            <ol>
+                <li>Japan
+                    <ul>
+                        <li>Tokyo</li>
+                        <li>Kyoto</li>
+                        <li>Osaka</li>
+                    </ul>
+                </li>
+                <li>China
+                    <ul>
+                        <li>Beijing</li>
+                        <li>Shanghai</li>
+                        <li>Xi'an</li>
+                    </ul>
+                </li>
+                <li>India
+                    <ul>
+                        <li>New Delhi</li>
+                        <li>Mumbai</li>
+                        <li>Jaipur</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Destination 3: America -->
+        <!-- Intent: Renders structured nested lists (ordered countries, unordered cities) for America -->
+        <section id="dest3" class="destination-section">
+            <h2>Destination 3: America</h2>
+            <ol>
+                <li>USA
+                    <ul>
+                        <li>New York City</li>
+                        <li>Los Angeles</li>
+                        <li>Chicago</li>
+                    </ul>
+                </li>
+                <li>Brazil
+                    <ul>
+                        <li>Rio de Janeiro</li>
+                        <li>São Paulo</li>
+                        <li>Salvador</li>
+                    </ul>
+                </li>
+                <li>Canada
+                    <ul>
+                        <li>Toronto</li>
+                        <li>Vancouver</li>
+                        <li>Montreal</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Destination 4: Africa -->
+        <!-- Intent: Renders structured nested lists (ordered countries, unordered cities) for Africa -->
+        <section id="dest4" class="destination-section">
+            <h2>Destination 4: Africa</h2>
+            <ol>
+                <li>South Africa
+                    <ul>
+                        <li>Cape Town</li>
+                        <li>Johannesburg</li>
+                        <li>Durban</li>
+                    </ul>
+                </li>
+                <li>Egypt
+                    <ul>
+                        <li>Cairo</li>
+                        <li>Luxor</li>
+                        <li>Sharm El Sheikh</li>
+                    </ul>
+                </li>
+                <li>Morocco
+                    <ul>
+                        <li>Marrakech</li>
+                        <li>Casablanca</li>
+                        <li>Fez</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+    </div>
+
+</body>
+</html>

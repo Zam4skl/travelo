@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations (File 2)</title>
+    <!-- Intent: Connects File 2 (HTML) with the external stylesheet (style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Liquid Glass Navigation Bar -->
+    <!-- Intent: Provides quick switching between File 2 (Travel Stories) and File 1 (Homepage) with iOS-style glassmorphism -->
+    <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="travel_stories.html" class="nav-link active">Travel Stories</a>
+    </nav>
+
+    <!-- Main Content Container with Glass Backplate -->
+    <div class="glass-container">
+        <h1>Travel Destinations</h1>
+
+        <!-- Travel Destinations Table -->
+        <!-- Intent: Displays 3 travel destinations alongside clickable attraction PNG images using tabular formatting -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Attraction</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Paris</td>
+                    <td>
+                        <!-- Intent: PNG Image jump link targeting Paris details at bottom of File 2 -->
+                        <a href="#paris-info">
+                            <img src="eiffel.png" alt="Eiffel Tower" class="attraction-img">
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Rome</td>
+                    <td>
+                        <!-- Intent: PNG Image jump link targeting Rome details at bottom of File 2 -->
+                        <a href="#rome-info">
+                            <img src="colosseum.png" alt="Colosseum" class="attraction-img">
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>New York</td>
+                    <td>
+                        <!-- Intent: PNG Image jump link targeting New York details at bottom of File 2 -->
+                        <a href="#ny-info">
+                            <img src="statue.png" alt="Statue of Liberty" class="attraction-img">
+                        </a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <!-- Attraction Details Section -->
+        <!-- Intent: Target jump anchors when an attraction image in the table is clicked -->
+        <div class="details-container">
+            <h2>Attraction Details</h2>
+
+            <section id="paris-info" class="detail-card">
+                <h3>Paris - Eiffel Tower</h3>
+                <p>The Eiffel Tower is a wrought-iron lattice tower located on the Champ de Mars in Paris, France. Constructed in 1889, it stands as one of the most recognizable structures in the world.</p>
+            </section>
+
+            <section id="rome-info" class="detail-card">
+                <h3>Rome - Colosseum</h3>
+                <p>The Colosseum is an ancient oval amphitheatre in the centre of Rome, Italy. It remains the largest amphitheatre ever built and is an iconic landmark of Roman architecture.</p>
+            </section>
+
+            <section id="ny-info" class="detail-card">
+                <h3>New York - Statue of Liberty</h3>
+                <p>The Statue of Liberty is a monumental neoclassical sculpture on Liberty Island in New York Harbor, representing freedom and international unity.</p>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>
