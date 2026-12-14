@@ -1,6 +1,14 @@
 /* =========================================================
    1. GLOBAL & BACKGROUND STYLING
    ========================================================= */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 /* Intent: Adds full-page background image and establishes overall typography */
 body {
     font-family: Arial, sans-serif;
@@ -40,8 +48,18 @@ hr {
     border-radius: 20px;
     padding: 30px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    width: 100%;
     max-width: 800px;
     margin: 0 auto 40px auto;
+}
+
+a:focus-visible {
+    outline: 3px solid #123f67;
+    outline-offset: 4px;
+}
+
+section[id] {
+    scroll-margin-top: 24px;
 }
 
 /* =========================================================
@@ -55,7 +73,7 @@ hr {
 
     /* Fixed to bottom center, stays put on scroll */
     position: fixed;
-    bottom: 25px;
+    bottom: max(25px, env(safe-area-inset-bottom));
     left: 50%;
     transform: translateX(-50%);
     z-index: 1000;
@@ -153,6 +171,11 @@ a.num-block:link {
 /* Destination List Hierarchy Styling */
 .destination-section {
     margin-bottom: 30px;
+    padding: 18px 22px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.06);
 }
 
 .destination-section h2 {
@@ -230,6 +253,8 @@ td {
 .attraction-img {
     width: 160px;
     height: 220px;
+    max-width: 100%;
+    display: block;
     object-fit: cover;
     border-radius: 8px;
     border: 1px solid rgba(255, 255, 255, 0.6);
@@ -303,4 +328,80 @@ td {
     font-size: 13px;
     font-weight: 400;
     color: #333333;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 14px 12px 110px;
+        background-attachment: scroll;
+    }
+
+    h1 {
+        font-size: clamp(26px, 7vw, 32px);
+    }
+
+    .glass-container {
+        padding: 20px 16px;
+        border-radius: 16px;
+    }
+
+    .number-container {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    a.num-block,
+    a.num-block:visited,
+    a.num-block:active,
+    a.num-block:link {
+        width: 48px;
+        height: 48px;
+    }
+
+    .destination-section {
+        padding: 16px;
+    }
+
+    table {
+        table-layout: fixed;
+    }
+
+    td {
+        padding: 10px 6px;
+    }
+
+    .attraction-img {
+        width: min(160px, 100%);
+        height: auto;
+        aspect-ratio: 4 / 5;
+        margin: 0 auto;
+    }
+
+    .main-nav {
+        bottom: max(12px, env(safe-area-inset-bottom));
+        max-width: calc(100vw - 24px);
+    }
+
+    .main-nav a.nav-link,
+    .main-nav a.nav-link:visited {
+        padding: 8px 16px;
+    }
+
+    .site-footer {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }

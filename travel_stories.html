@@ -11,13 +11,13 @@
 
     <!-- Liquid Glass Navigation Bar -->
     <!-- Intent: Provides quick switching between File 2 (Travel Stories) and File 1 (Homepage) with iOS-style glassmorphism -->
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Main navigation">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="travel_stories.html" class="nav-link active">Travel Stories</a>
+        <a href="travel_stories.html" class="nav-link active" aria-current="page">Travel Stories</a>
     </nav>
 
     <!-- Main Content Container with Glass Backplate -->
-    <div class="glass-container">
+    <main class="glass-container">
         <h1>Travel Destinations</h1>
 
         <!-- Travel Destinations Table -->
@@ -25,8 +25,8 @@
         <table>
             <thead>
                 <tr>
-                    <th>Destination</th>
-                    <th>Attraction</th>
+                    <th scope="col">Destination</th>
+                    <th scope="col">Attraction</th>
                 </tr>
             </thead>
             <tbody>
@@ -81,7 +81,7 @@
                 <h3>New York - Statue of Liberty</h3>
                 <p>The Statue of Liberty is a monumental neoclassical sculpture on Liberty Island in New York Harbor, representing freedom and international unity.</p>
             </section>
-        </div>
+        </main>
     </div>
 
     <!-- Liquid Glass Footer -->
